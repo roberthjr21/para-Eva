@@ -1,0 +1,97 @@
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Lato&display=swap');
+
+body {
+    font-family: 'Lato', sans-serif;
+    background: linear-gradient(135deg, #ffe6f0 0%, #ffb3d9 50%, #ff99cc 100%);
+    margin: 0;
+    padding: 20px;
+    color: #8b0000;
+    min-height: 100vh;
+    position: relative;
+}
+
+body::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-image: 
+        radial-gradient(circle at 20% 80%, rgba(255, 192, 203, 0.3) 0%, transparent 50%),
+        radial-gradient(circle at 80% 20%, rgba(255, 105, 180, 0.3) 0%, transparent 50%),
+        radial-gradient(circle at 40% 40%, rgba(255, 20, 147, 0.2) 0%, transparent 50%);
+    pointer-events: none;
+}
+
+.loading-container {
+    max-width: 900px;
+    margin: 0 auto;
+    background: #fff0f5;
+    padding: 50px;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(255, 0, 0, 0.2);
+    text-align: left;
+    border: 3px solid #ff69b4;
+    position: relative;
+    animation: fadeIn 2s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.loading-container::after {
+    content: '💖 Sellado con Amor 💖';
+    position: absolute;
+    bottom: 10px;
+    right: 20px;
+    font-family: 'Dancing Script', cursive;
+    font-size: 1.5em;
+    color: #ff1493;
+    transform: rotate(-5deg);
+    opacity: 0.7;
+}
+
+.loading-container::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTAwIiBoZWlnaHQ9IjEwMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48ZGVmcz48cGF0dGVybiBpZD0icGFwZXIiIHBhdHRlcm5Vbml0cz0idXNlclNwYWNlT25Vc2UiIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIj48cmVjdCB3aWR0aD0iMTAwIiBoZWlnaHQ9IjEwMCIgZmlsbD0iI2ZmZmVmNyIvPjxjaXJjbGUgY3g9IjUwIiBjeT0iNTAiIHI9IjEiIGZpbGw9IiNkNGE5MzciIG9wYWNpdHk9IjAuMSIvPjwvcGF0dGVybj48L2RlZnM+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgZmlsbD0idXJsKCNwYXBlcikifjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIGZpbGw9InVybCgjcGFwZXIpIi8+PC9zdmc+') repeat;
+    opacity: 0.05;
+    pointer-events: none;
+    border-radius: 15px;
+}
+
+.spinner {
+    display: none; /* Ocultar el spinner ya que no es necesario */
+}
+
+@keyframes spin {
+    /* Animación removida */
+}
+
+h1 {
+    font-family: 'Dancing Script', cursive;
+    font-size: 2.5em;
+    margin-bottom: 30px;
+    color: #dc143c;
+    text-align: center;
+    text-shadow: 2px 2px 4px rgba(255, 105, 180, 0.5);
+}
+
+p {
+    line-height: 1.8;
+    font-size: 1em;
+    margin-bottom: 20px;
+    text-indent: 20px;
+}
+
+.saludo {
+    text-indent: 0;
+    font-weight: bold;
+}
